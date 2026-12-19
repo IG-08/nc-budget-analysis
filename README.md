@@ -10,7 +10,7 @@ An end-to-end data analysis project examining North Carolina's FY2024 government
 ## Tools & Technologies
 | Tool | Purpose |
 |------|---------|
-| Python (Pandas) | Data cleaning, transformation, outlier detection |
+| Python | Data cleaning, transformation, outlier detection |
 | Tableau Public | Interactive dashboard and visualization |
 | NC OpenBudget | Data source (public government expenditure data) |
 
@@ -26,7 +26,7 @@ An end-to-end data analysis project examining North Carolina's FY2024 government
 
 ## What I Did
 
-### 1. Data Cleaning (Python / Pandas)
+### 1. Data Cleaning (Python)
 - Converted currency columns from accounting text format (e.g. `$1,234,567`) to numeric
 - Standardized inconsistent category labels (e.g. `Aid And Public Assistance` → `Aid & Public Assistance`) — reduced from 18 to 16 unique account groups
 - Trimmed whitespace across all text columns
